@@ -1,5 +1,7 @@
 # tasknest
 
+[![CI](https://github.com/sherafgan26/tasknest/actions/workflows/ci.yml/badge.svg)](https://github.com/sherafgan26/tasknest/actions/workflows/ci.yml)
+
 A small task manager built with React and TypeScript. You can add tasks, mark them as done, edit them inline, or delete them. State lives in component state — there is no backend.
 
 ## Stack
